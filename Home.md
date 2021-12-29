@@ -26,7 +26,7 @@ The source code is managed with same repo tool chain as Google AOSP (Android Ope
 
 ## Building the image
 
-# Download and compile gcc toolchain
+### Download and compile gcc toolchain
 
 `wget https://ftp.gnu.org/gnu/gcc/gcc-10.2.0/gcc-10.2.0.tar.xz`
 
@@ -48,7 +48,7 @@ Install gcc toolchain
 
 `make install`
 
-# Building optee os and test
+### Building optee os and test
 
 `cd op-tee-ia`
 
