@@ -26,7 +26,7 @@ The source code is managed with same repo tool chain as Google AOSP (Android Ope
 
 ## Building the image
 
-we recommend to use gcc-10.2.0 toolchain to build optee. If you want to use your Linux own gcc, you can remove the following lineslines in Makefile located in op-tee-ia directory.
+we recommend to use gcc-10.2.0 toolchain to build optee. If you want to use your Linux own gcc, you can remove the following lines in op-tee-ia/Makefile.
 
 `export PATH := /usr/local/gcc-10.2.0/bin:$(PATH)`
 
